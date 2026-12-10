@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+
+# Local development record (must stay local)
+NOTE.md
+
+# Instructor-supplied instances (not committed)
+*.vrp
+
+# Local logs
+logs/
+
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+secrets.toml
+.streamlit/secrets.toml
+credentials*.json
+*credentials*
+*secret*
+
+# Python / OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
